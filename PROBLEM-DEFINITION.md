@@ -1,6 +1,6 @@
-##  Need statement:
+##  Need statement:-
 ### Annapoorna catering services wants an automatic food catering bot for a wedding function due to shortage of labours.
-##  Question and answer
+##  Question and answer:-
 Question| Answer|Objective/Function/Constraints
  --------|------|------------------------------
 1.What Should be the size of machine?|Max Dimensions : 1.5ft*1.5ft|Constraint
@@ -16,7 +16,7 @@ Question| Answer|Objective/Function/Constraints
 11.How many solids should it serve for each time|Only One Solid Each Time|Objective
 12.What is the maximum space would you give for the set up?|1.5m*1.5m|Constraint
 --------------------------------------------------------------------------------------------------------------------------
-## Basic Survey And Requirements :
+## Basic Survey And Requirements :-
 Sr.No|Observation from Survey|Requirements
 -----|-----------------|------------
 1.|Weight of the machine|It should not exceed 3 Kg.
@@ -24,7 +24,7 @@ Sr.No|Observation from Survey|Requirements
 3.|Type of Material it can serve|Only Solids.
 4.|Portable/Fixed|It should be fixed but should be Rotatable.  
 --------------------------------------------------------------------------------------------------------------------------
-## Identifying Clients Objectives :
+## Identifying Clients Objectives :-
 Sr.No|Objectives
 -----|----------
 1.|Machine Should be Automatic.
@@ -44,10 +44,10 @@ Sr.No|Constraints
 4.|It should weigh Max 3 Kg.
 5.|It should be set up within the space of 1.5m*1.5m.
 --------------------------------------------------------------------------------------------------------------------------
-## Problem Definition 2 : 
+## Problem Definition 2 :-
 ### Design Automatic Catering Bot which should serve only solids and should supply only one solid each time ,should be fixed and should be Rotatable.It should have max Dimensions of 1.5ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.
 --------------------------------------------------------------------------------------------------------------------------
-## Establish Functions : 
+## Establish Functions :-
 Sr.No|Functions
 -----|---------
 1.|It should sense the plate.
@@ -55,6 +55,6 @@ Sr.No|Functions
 3.|It should rotate in the direction of the plate sensed.
 4.|It should deliver the solids in the respective plates sensed.
 --------------------------------------------------------------------------------------------------------------------------
-## Problem Definition 3 : 
+## Problem Definition 3 :-
 ### Design Automatic Catering Bot which should serve only solids and should supply only one solid each time ,should be fixed and should be Rotatable.It should have max Dimensions of 1.5ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.It should sense the plate and should deliver the solid in the respective plate sensed.
 
