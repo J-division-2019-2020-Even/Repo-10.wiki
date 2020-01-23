@@ -1,7 +1,7 @@
- # Question and answer
 ##  Need statement:
 ### Annapoorna catering services wants an automatic food catering bot for a wedding function due to shortage of labours.
- Question| Answer|Objective/Function/Constraints
+##  Question and answer
+Question| Answer|Objective/Function/Constraints
  --------|------|------------------------------
 1.What Should be the size of machine?|Max Dimensions : 1.5ft*1.5ft|Constraint
 2.What would be the budget for this machine?|Less than Rs.4000|Constraint
@@ -33,7 +33,7 @@ Sr.No|Objectives
 4.|It should be serve only one solid each time.
 --------------------------------------------------------------------------------------------------------------------------
 ##  Problem Definition 1 :
-### Design Automatic Catering Bot which should serve only solids and should supply only one solid each time ,should be fixed and should be Rotatable.
+### Design Automatic Catering Bot which should serve only solids and should supply only one solid each time,should be fixed and should be Rotatable.
 --------------------------------------------------------------------------------------------------------------------------
 ## Identify Constraints :
 Sr.No|Constraints
