@@ -50,10 +50,10 @@ Sr.No|Constraints
 ## Establish Functions :-
 Sr.No|Functions
 -----|---------
-1.|It should sense the plate.
-2.|It should hold the Solids.
-3.|It should rotate in the direction of the plate sensed.
-4.|It should deliver the solids in the respective plates sensed.
+1.|Sensing the plate.
+2.|Sensing the quantity of food to be supplied.(High,Medium,Low).
+3.|Dispensing the food into the plate.
+4.|Indication of completion of process.
 --------------------------------------------------------------------------------------------------------------------------
 ## Problem Definition 3 :-
 ### Design Automatic Catering Bot which should serve only solids and should supply only one solid each time ,should be fixed and should be Rotatable.It should have max Dimensions of 1.5ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.It should sense the plate and should deliver the solid in the respective plate sensed.
