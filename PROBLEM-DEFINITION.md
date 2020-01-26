@@ -45,7 +45,8 @@ Sr.No|Constraints
 5.|It should be set up within the space of 1.5m*1.5m.
 --------------------------------------------------------------------------------------------------------------------------
 ### Problem Definition version 2 :-
- Design Automatic Catering Bot which should serve only solids,should be Fixed.It should have max Dimensions of 1.5ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.
+Design Automatic Catering Bot which should serve only solids,should be Fixed.It should have max Dimensions of 1.5ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.
+  
 --------------------------------------------------------------------------------------------------------------------------
 ## Establish Functions :-
 Sr.No|Functions
