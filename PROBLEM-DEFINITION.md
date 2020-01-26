@@ -30,15 +30,15 @@ Sr.No|Objectives
 1.|Machine Should be Automatic.
 2.|Machine should be fixed.
 3.|It should be ready within 3-4 months.
-4.|It should be serve only one solid each time.
+4.|It should serve food base on the user need(high,low,Medium).
 --------------------------------------------------------------------------------------------------------------------------
 ##  Problem Definition 1 :
-### Design Automatic Catering Bot which should serve only solids and should supply only one solid each time,should be fixed and should be Rotatable.
+### Design Automatic Catering Bot which should serve only solids and should supply food base on the user's requirement ,should be fixed.
 --------------------------------------------------------------------------------------------------------------------------
 ## Identify Constraints :
 Sr.No|Constraints
 -----|-----------
-1.|It should have max Dimensions of 1.5ft*1.5ft
+1.|It should have max Dimensions of 1.5ft*1.5ft*1.5ft
 2.|Cost Should be less than 4000.
 3.|It should work continuously for min 3 Hrs.
 4.|It should weigh Max 3 Kg.
