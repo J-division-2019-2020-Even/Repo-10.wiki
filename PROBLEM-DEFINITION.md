@@ -11,7 +11,7 @@ Question| Answer|Objective/Function/Constraints
 6.You Want machine to be Portable or Fixed?|Fixed|Objective
 7.When do you want the machine to be ready?|Within 3-4 Months|Objective
 8.What Type of materials do you expect the machine to serve?|Only Solids|Objective
-9.What Other functions do you Expect the machine to do?  |* It should be able to sense the plate.*It should hold the Solids.*It should rotate in the direction of the plate sensed.*It should deliver the solid in respective plates.|Functions
+9.What Other functions do you Expect the machine to do?  |* sensing the plate.*sensing the quantity of food to be suplied.*Dispensing the food.*Indicate the completion of process.|Functions
 10.Should the machine have container facilities to store  the materials?|No|Objective
 11.How many solids should it serve for each time|Only One Solid Each Time|Objective
 12.What is the maximum space would you give for the set up?|1.5m*1.5m|Constraint
