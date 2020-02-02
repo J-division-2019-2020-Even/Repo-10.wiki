@@ -17,6 +17,7 @@
   * Engineersgarage.com
   ## Components and subcomponents required : 
   * Arduino.
+   ![](https://tse4.mm.bing.net/th?id=OIP.Q0PiQhbz6HG3RrqrmNyStQHaE3&pid=Api&P=0&w=230&h=152)
   * Jumper Wires.
   * DC Motors. 
   * Bread Board Etc.
