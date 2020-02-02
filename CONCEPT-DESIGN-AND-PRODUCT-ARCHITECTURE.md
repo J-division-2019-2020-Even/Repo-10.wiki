@@ -4,6 +4,7 @@
 
 
 ### Concept 2:
+![Design 2](https://user-images.githubusercontent.com/59924751/73609482-2434d380-45f4-11ea-93f2-84137cb2f0ee.PNG)
 
 ### Concept 3:
 ### Concept 4:
