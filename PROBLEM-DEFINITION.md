@@ -3,15 +3,15 @@
 ##  Question and answer:-
 Question| Answer|Objective/Function/Constraints
  --------|------|------------------------------
-1.What Should be the size of machine?|Max Dimensions : 1.5ft*1.5ft|Constraint
+1.What Should be the size of machine?|Max Dimensions : 1.5ft * 1.5ft * 2ft|Constraint
 2.What would be the budget for this machine?|Less than Rs.4000|Constraint
 3.For How much time should the machine work continuously?|Min 3 Hrs|Constraint
-4.What should be the weight of the machine?|Max 3 Kg|Constraint
+4.What should be the weight of the machine?|Max 5 Kg|Constraint
 5.Should the Machine be Automatic or Manual?|Automatic|Objective
 6.You Want machine to be Portable or Fixed?|Fixed|Objective
 7.When do you want the machine to be ready?|Within 3-4 Months|Objective
 8.What Type of materials do you expect the machine to serve?|Only Solids|Objective
-9.What Other functions do you Expect the machine to do?  |* sensing the plate.*sensing the quantity of food to be suplied.*Dispensing the food.*Indicate the completion of process.|Functions
+9.What Other functions do you Expect the machine to do?  |* sensing the plate.                                            * sensing the quantity of food to be suplied. * Dispensing the food. * Indicate the completion of process.|Functions
 10.Should the machine have container facilities to store  the materials?|Yes|Objective
 11.How much quantity of food it need to supply each time?|depending on user need(high,low,medium)|Objective
 12.What is the maximum space would you give for the set up?|1.5m*1.5m|Constraint
@@ -19,7 +19,7 @@ Question| Answer|Objective/Function/Constraints
 ## Basic Survey And Requirements :-
 Sr.No|Observation from Survey|Requirements
 -----|-----------------|------------
-1.|Weight of the machine|It should not exceed 3 Kg.
+1.|Weight of the machine|It should not exceed 5 Kg.
 2.|Cost|It should be Cost-effective and should be less than or equal to Rs.4000.
 3.|Type of Material it can serve|Only Solids.
 4.|Portable/Fixed|It should be fixed but should be Rotatable.  
@@ -39,14 +39,14 @@ Sr.No|Objectives
 ## Identify Constraints :
 Sr.No|Constraints
 -----|-----------
-1.|It should have max Dimensions of 1.5ft*1.5ft*1.5ft
+1.|It should have max Dimensions of 1.5ft * 1.5 ft * 2ft
 2.|Cost Should be less than 4000.
 3.|It should work continuously for min 3 Hrs.
-4.|It should weigh Max 3 Kg.
+4.|It should weigh Max 5 Kg.
 5.|It should be set up within the space of 2m*2m.
 --------------------------------------------------------------------------------------------------------------------------
 ### Problem Definition version 2 :-
-Design Automatic Catering Bot which should serve only solids,should be Fixed.It should have max Dimensions of 1.5ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.
+Design Automatic Catering Bot which should serve only solids,should be Fixed.It should have max Dimensions of 1.5ft * 1.5ft * 2ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.
   
 --------------------------------------------------------------------------------------------------------------------------
 ## Establish Functions :-
@@ -58,5 +58,5 @@ Sr.No|Functions
 4.|Indication of completion of process.
 --------------------------------------------------------------------------------------------------------------------------
 ###  Problem Definition version 3 :-
- Design Automatic Catering Bot which should serve only solids and.It should have max Dimensions of 1.5ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.It should sense the plate and should deliver the solid in the respective plate sensed.
+ Design Automatic Catering Bot which should serve only solids and.It should have max Dimensions of 1.5ft * 1.5ft * 2ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.It should sense the plate and should deliver the solid in the respective plate sensed.
 
