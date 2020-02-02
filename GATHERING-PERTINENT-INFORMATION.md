@@ -3,7 +3,7 @@
   * Google. 
   * PDFs downloaded from google.
 ## Existing Solutions : 
- ###  * Huminoid robots are used to serve foods in hotels :
+ ###  * Humanoid robots are used to serve foods in hotels :
 ![](https://cdn.trendhunterstatic.com/thumbs/softbanks-pepper-robot.jpeg)
  ###   * Robotic Arms : 
  ![](https://ak3.picdn.net/shutterstock/videos/5544383/thumb/1.jpg)
