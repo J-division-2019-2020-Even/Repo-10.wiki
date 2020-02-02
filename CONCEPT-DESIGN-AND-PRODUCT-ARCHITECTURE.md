@@ -10,6 +10,8 @@
 ![Design 3](https://user-images.githubusercontent.com/59924751/73609567-ef754c00-45f4-11ea-8e22-a6a6af5a47f7.jpeg)
 
 ## Concept 4:
+![Design 4](https://user-images.githubusercontent.com/59924751/73609746-c786e800-45f6-11ea-9782-40647937e873.jpeg)
+
 
 ## CONCEPT SELECTION : 
 ### Weightage to Objective : 
