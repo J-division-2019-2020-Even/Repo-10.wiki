@@ -65,4 +65,5 @@ Concept 4|
 ||Cost|4|Since the materials used are cheap the machine is cost effective
  -------------------------------------------------------------------------------------------------------------------------
 ## Selected Design :
+![](![Design 4](https://user-images.githubusercontent.com/59924751/73674516-aeedff00-46d6-11ea-9509-b58d3f34c4dc.jpeg))
         
