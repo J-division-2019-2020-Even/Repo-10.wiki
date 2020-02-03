@@ -4,7 +4,11 @@
 
 ##  Functional Clustering :
 ![FUNCTIONAL CLUSTERING](https://user-images.githubusercontent.com/59968463/73607818-19bd0e80-45e1-11ea-98a9-c1bddb09247a.png)
-
+###  Sub systems identified:
+* Storage Unit
+* Interface Unit
+* Dispensing Unit
+* Casing Unit
 ##  Estabilishing Means - Morphological Chart : 
 Sr.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 -----|---------|------|------|------|------|
