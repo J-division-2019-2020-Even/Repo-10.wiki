@@ -11,10 +11,10 @@ Question| Answer|Objective/Function/Constraints
 6.You Want machine to be Portable or Fixed?|Fixed|Objective
 7.When do you want the machine to be ready?|Within 3-4 Months|Objective
 8.What Type of materials do you expect the machine to serve?|Only Solids|Objective
-9.What Other functions do you Expect the machine to do?  |* sensing the plate.                                            * sensing the quantity of food to be suplied. * Dispensing the food. * Indicate the completion of process.|Functions
+9.What Other functions do you Expect the machine to do?  ||* sensing the plate.                                            ||* sensing the quantity of food to be suplied.|| * Dispensing the food. ||* Indicate the completion of process.|Functions
 10.Should the machine have container facilities to store  the materials?|Yes|Objective
 11.How much quantity of food it need to supply each time?|depending on user need(high,low,medium)|Objective
-12.What is the maximum space would you give for the set up?|1.5m*1.5m|Constraint
+12.What is the maximum space would you give for the set up?|2ft * 2ft|Constraint
 --------------------------------------------------------------------------------------------------------------------------
 ## Basic Survey And Requirements :-
 Sr.No|Observation from Survey|Requirements
@@ -43,7 +43,7 @@ Sr.No|Constraints
 2.|Cost Should be less than 4000.
 3.|It should work continuously for min 3 Hrs.
 4.|It should weigh Max 5 Kg.
-5.|It should be set up within the space of 2m*2m.
+5.|It should be set up within the space of 2ft * 2ft.
 --------------------------------------------------------------------------------------------------------------------------
 ### Problem Definition version 2 :-
 Design Automatic Catering Bot which should serve only solids,should be Fixed.It should have max Dimensions of 1.5ft * 1.5ft * 2ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.
@@ -58,5 +58,5 @@ Sr.No|Functions
 4.|Indication of completion of process.
 --------------------------------------------------------------------------------------------------------------------------
 ###  Problem Definition version 3 :-
- Design Automatic Catering Bot which should serve only solids and.It should have max Dimensions of 1.5ft * 1.5ft * 2ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 1.5m*1.5m.It should sense the plate and should deliver the solid in the respective plate sensed.
+ Design Automatic Catering Bot which should serve only solids and.It should have max Dimensions of 1.5ft * 1.5ft * 2ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 2ft * 2ft.It should sense the plate and should deliver the solid in the respective plate sensed.
 
