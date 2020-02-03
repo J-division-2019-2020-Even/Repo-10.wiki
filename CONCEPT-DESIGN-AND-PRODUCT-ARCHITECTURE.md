@@ -17,50 +17,52 @@
 ### Weightage to Objective : 
 Sl No| Objectives|Weightage|
 -----|-----------|---------|
-1.|User-Friendly|
-2.|Hygenic|
-3.|Portability|
-4.|Automatic|
-5.|Cost|
+1.|User-Friendly|07
+2.|Hygenic|09
+3.|Portability|06
+4.|Automatic|05
+5.|Cost|04
 
 ### PUGH CHART:
 
-Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
-----------|---------|---------|---------|---------|
-User-Friendly|
-Hygenic|
-Portability|
-Automatic|
-Cost|
-+Score|
--Score|
-Total|
+Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
+----------|---------|---------|---------|---------|---------|
+User-Friendly| 07  |0 |     0| DATUM   |   0     |
+Hygenic|   09  | -     |     0   |DATUM|+|
+Portability|06 |0| 0 |DATUM|0|
+Automatic| 05  |+ |- |DATUM|+|
+Cost|  04 |0|++|DATUM|+|
++Score||5|8|0|18|
+-Score||-9|-5|0|0|
+Total||-4|3|0|18|
 
 ### JUSTIFICATION:
 Concepts|Objectives|Score Given|Justification|
 --------|----------|-----------|-------------|
 Concept 1|
-||User-Friendly|
-||Hygenic|
-||Portability|
-||Automatic|
-||Cost|
+||User-Friendly|0|
+||Hygenic|-9|
+||Portability|0|
+||Automatic|5|
+||Cost|0|
 Concept 2|
-||User-Friendly|
-||Hygenic|
-||Automatic|
-||Cost|
+||User-Friendly|0|
+||Hygenic|0|
+||Portability|0|
+||Automatic|-5|
+||Cost|8|
 Concept 3|
-||User-Friendly|
-||Hygenic|
-||Portability|
-||Automatic|
-||Cost|
+||User-Friendly|0|DATUM|
+||Hygenic|0|DATUM|
+||Portability|0|DATUM|
+||Automatic|0|DATUM|
+||Cost|0|DATUM|
 Concept 4|
-||User-Friendly|
-||Hygenic|
-||Portability|
-||Automatic|
-||Cost|
+||User-Friendly|0|Since no harmful and injurious(like Blades) materials are not used Machine is user friendly. 
+||Hygenic|9|Since in this machine we are using steel container it is hygienic.
+||Portability|0|It's portability is almost same as datum.
+||Automatic|5|The Machine is Fully automatic
+||Cost|4|Since the materials used are cheap the machine is cost effective
  -------------------------------------------------------------------------------------------------------------------------
-## Selected Design :        
+## Selected Design :
+        
