@@ -40,17 +40,17 @@ Total||-4|3|0|18|
 Concepts|Objectives|Score Given|Justification|
 --------|----------|-----------|-------------|
 Concept 1|
-||User-Friendly|0|
-||Hygenic|-9|
-||Portability|0|
-||Automatic|5|
-||Cost|0|
+||User-Friendly|0|easy to use|
+||Hygenic|-9|items will not be served in a proper manner|
+||Portability|0|easy to carry and handle|
+||Automatic|5|easy way of working|
+||Cost|0|materials used are not so costly|
 Concept 2|
-||User-Friendly|0|
-||Hygenic|0|
-||Portability|0|
-||Automatic|-5|
-||Cost|8|
+||User-Friendly|0|user can use it in an easy way|
+||Hygenic|0|it is hygenic|
+||Portability|0|it can be carried easily|
+||Automatic|-5|it is not automatic|
+||Cost|8|materials used are cheap and durable|
 Concept 3|
 ||User-Friendly|0|DATUM|
 ||Hygenic|0|DATUM|
