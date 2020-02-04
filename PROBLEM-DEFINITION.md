@@ -49,6 +49,7 @@ Sr.No|Constraints
 3.|It should work continuously for min 3 Hrs.
 4.|It should weigh Max 5 Kg.
 5.|It should be set up within the space of 2ft * 2ft.
+6.|The product should be ready within a time period of 3 months.
 --------------------------------------------------------------------------------------------------------------------------
 ### Problem Definition version 2 :-
 Design Automatic Catering Bot which should do hygienic catering service and should supply food based on the user's requirement ,should be fixed and user friendly.It should have max Dimensions of 1.5ft * 1.5ft * 2ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 2ft * 2ft.
