@@ -8,7 +8,7 @@ Question| Answer|Objective/Function/Constraints
 3.For How much time should the machine work continuously?|Min 3 Hrs|Constraint
 4.What should be the weight of the machine?|Max 5 Kg|Constraint
 5.Should the Machine be Automatic or Manual?|Automatic|Objective
-6.You Want machine to be Portable or Fixed?|Fixed|Objective
+6.You Want machine to be Portable or Fixed?|Portable|Objective
 7.When do you want the machine to be ready?|Within 3-4 Months|Constraint
 8.Should the machine be user friendly|Yes|Objective 
 9.What Other functions do you Expect the machine to do?  | Sensing the plate |                                          
@@ -26,19 +26,19 @@ Sr.No|Observation from Survey|Requirements
 1.|Weight of the machine|It should not exceed 5 Kg.
 2.|Cost|It should be Cost-effective and should be less than or equal to Rs.4000.
 3.|Type of Material it can serve|Only Solids.
-4.|Portable/Fixed|It should be fixed .  
+4.|Portable/Fixed|It should be Portable .  
 --------------------------------------------------------------------------------------------------------------------------
 ## Identifying Clients Objectives :-
 Sr.No|Objectives
 -----|----------
 1.|Machine Should be Automatic.
-2.|Machine should be fixed.
+2.|Machine should be Portable.
 .|It should serve food base on the user need(high,low,Medium).
 4.|It should be user friendly.
 5.|It should be Hygienic.
 --------------------------------------------------------------------------------------------------------------------------
 ### Problem Definition version 1 :-
- Design Automatic Catering Bot which should do hygienic catering service and should supply food based on the user's requirement ,should be fixed and user friendly.
+ Design Automatic Catering Bot which should do hygienic catering service and should supply food based on the user's requirement ,should be Portable and user friendly.
  
 --------------------------------------------------------------------------------------------------------------------------
 ## Identify Constraints :
@@ -52,7 +52,7 @@ Sr.No|Constraints
 6.|The product should be ready within a time period of 3 months.
 --------------------------------------------------------------------------------------------------------------------------
 ### Problem Definition version 2 :-
-Design Automatic Catering Bot which should do hygienic catering service and should supply food based on the user's requirement ,should be fixed and user friendly.It should have max Dimensions of 1.5ft * 1.5ft * 2ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 2ft * 2ft.
+Design Automatic Catering Bot which should do hygienic catering service and should supply food based on the user's requirement ,should be Portable and user friendly.It should have max Dimensions of 1.5ft * 1.5ft * 2ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 2ft * 2ft.
   
 --------------------------------------------------------------------------------------------------------------------------
 ## Establish Functions :-
@@ -64,6 +64,6 @@ Sr.No|Functions
 4.|Indication of completion of process.
 --------------------------------------------------------------------------------------------------------------------------
 ###  Problem Definition version 3 :-
-Design Automatic Catering Bot which should do hygienic catering service and should supply food based on the user's requirement ,should be fixed and user friendly.It should have max Dimensions of 1.5ft * 1.5ft * 2ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 2ft * 2ft. machine should serve food only after sensing the plate and quantity of food to be supplied
+Design Automatic Catering Bot which should do hygienic catering service and should supply food based on the user's requirement ,should be portable and user friendly.It should have max Dimensions of 1.5ft * 1.5ft * 2ft and the cost of the machine should not exceed Rs.4000.It should work continuously for min 3 Hrs ,should be less weighted and should be set up within the area of 2ft * 2ft. machine should serve food only after sensing the plate and quantity of food to be supplied
 and finally indicate the completion of process.  
   
