@@ -34,7 +34,7 @@ Automatic| 05  |+ |- |DATUM|+|
 Cost|  04 |0|++|DATUM|-|
 +Score||5|8|0|14|
 -Score||-9|-5|0|-4|
-Total||-4|3|0|14|
+Total||-4|3|0|10|
 
 ### JUSTIFICATION:
 Concepts|Objectives|Score Given|Justification|
