@@ -28,42 +28,42 @@ Sl No| Objectives|Weightage|
 Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 ----------|---------|---------|---------|---------|---------|
 User-Friendly| 07  |0 |     0| DATUM   |   0     |
-Hygenic|   09  | -     |     0   |DATUM|+|
+Hygienic|   09  | -     |     0   |DATUM|+|
 Portability|06 |0| 0 |DATUM|0|
 Automatic| 05  |+ |- |DATUM|+|
-Cost|  04 |0|++|DATUM|+|
-+Score||5|8|0|18|
--Score||-9|-5|0|0|
-Total||-4|3|0|18|
+Cost|  04 |0|++|DATUM|-|
++Score||5|8|0|14|
+-Score||-9|-5|0|-4|
+Total||-4|3|0|14|
 
 ### JUSTIFICATION:
 Concepts|Objectives|Score Given|Justification|
 --------|----------|-----------|-------------|
 Concept 1|
 ||User-Friendly|0|easy to use|
-||Hygenic|-9|items will not be served in a proper manner|
+||Hygienic|-9|items will not be served in a proper manner|
 ||Portability|0|easy to carry and handle|
 ||Automatic|5|easy way of working|
 ||Cost|0|materials used are not so costly|
 Concept 2|
-||User-Friendly|0|user can use it in an easy way|
-||Hygenic|0|it is hygenic|
-||Portability|0|it can be carried easily|
-||Automatic|-5|it is not automatic|
-||Cost|8|materials used are cheap and durable|
+||User-Friendly|0|User can use it in an easy way|
+||Hygienic|0|It is hygienic|
+||Portability|0|It can be carried easily|
+||Automatic|-5|It is not automatic|
+||Cost|8|Materials used are cheap and durable|
 Concept 3|
-||User-Friendly|0|DATUM|
-||Hygenic|0|DATUM|
-||Portability|0|DATUM|
-||Automatic|0|DATUM|
-||Cost|0|DATUM|
+||User-Friendly|0|It is not harmful and is user friendly|
+||Hygienic|0|It is hygienic since there are two different passages for two different food items.  |
+||Portability|0|It can be moved from one place to the other place|
+||Automatic|0|It is quite difficult to make the machine automatic since plate connected to the motor is directly placed above the dispenser so it is difficult for the plate to rotate|
+||Cost|0|The machine is cost-effective|
 Concept 4|
 ||User-Friendly|0|Since no harmful and injurious(like Blades) materials are not used Machine is user friendly. 
 ||Hygenic|9|Since in this machine we are using steel container it is hygienic.
 ||Portability|0|It's portability is almost same as datum.
 ||Automatic|5|The Machine is Fully automatic
-||Cost|4|Since the materials used are cheap the machine is cost effective
+||Cost|-4|Since extra wooden block is placed and the inner coating of containers is made up steel sheets it is bit costly as compared to the datum
  -------------------------------------------------------------------------------------------------------------------------
 ## Selected Design :
-![](![Design 4](https://user-images.githubusercontent.com/59924751/73674516-aeedff00-46d6-11ea-9509-b58d3f34c4dc.jpeg))
+  ![](![Design 4](https://user-images.githubusercontent.com/59924751/73674516-aeedff00-46d6-11ea-9509-b58d3f34c4dc.jpeg))
         
