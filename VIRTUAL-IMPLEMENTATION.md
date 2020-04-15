@@ -16,8 +16,6 @@
 ![FLOWCHART INTERFACING UNIT](https://user-images.githubusercontent.com/59924751/79361470-f4df0300-7f62-11ea-9cf8-c1512bfce827.PNG)
 # Flow Chart of Entire System:
 # Bill Of Materials(BOM) of System:
-[BOM of system.docx](https://github.com/J-division-2019-2020-Even/Repo-10/files/4482453/BOM.of.system.docx)
-
-
+ 
 
 
