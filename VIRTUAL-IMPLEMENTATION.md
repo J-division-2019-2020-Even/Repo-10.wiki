@@ -17,7 +17,7 @@
 # 3D Model of System:
  ![assembly 2](https://user-images.githubusercontent.com/59924751/79363624-c1ea3e80-7f65-11ea-88c9-8b309d260b63.PNG)
 # Flow Chart of Entire System:
-
+![IMG-20200415-WA0024](https://user-images.githubusercontent.com/59924751/79365416-3faf4980-7f68-11ea-946a-d78650fdf5a6.jpg)
 # Circuit Of Entire System:
 ![circuit](https://user-images.githubusercontent.com/59924751/79364903-96685380-7f67-11ea-99b0-7b942f2ef008.PNG)
 # Bill Of Materials(BOM) of System:
