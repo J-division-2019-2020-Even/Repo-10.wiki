@@ -24,4 +24,55 @@
 ![BOM github](https://user-images.githubusercontent.com/59924751/79362685-8602a980-7f64-11ea-8610-7f63443df36c.PNG)
  
 
+# BATTERY SIZING AND BATTERY SIZING
 
+##MOTOR SIZING
+
+Total Mass to be sustained by the motor=Mass of rice+Weight of the slider plate+connects
+                                       =Approx. 150 Gms=0.15 Kg
+
+WKT,
+
+Torque=Fxr
+
+But,
+
+F=mg
+
+where m is the total mass
+
+g=9.8
+
+F=0.15x9.8
+
+F=1.47 
+
+Torque=Total Force x Radius
+
+Radius=5 cm
+
+Torque=1.47 x 3 Kg-cm
+
+Torque=4.41 Kg-cm
+
+Since Torque required is 4.41 Kg-cm Motor required should be of Approx. 30 rpm.
+
+
+##BATTERY SIZING
+
+
+We know that P=2xpixNxT/60
+
+Where N is the speed and T time
+
+Here, 
+
+N=30rpm
+
+T=4hrs
+
+P=2x3.142x30x4/60
+
+P=12.5
+
+Since Power is  12.5 the battery required will be of Approx. 12 V.
