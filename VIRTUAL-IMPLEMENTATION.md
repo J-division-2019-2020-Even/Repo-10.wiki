@@ -26,7 +26,7 @@
 
 # BATTERY SIZING AND BATTERY SIZING
 
-##MOTOR SIZING
+## MOTOR SIZING
 
 Total Mass to be sustained by the motor=Mass of rice+Weight of the slider plate+connects
                                        =Approx. 150 Gms=0.15 Kg
@@ -58,7 +58,7 @@ Torque=4.41 Kg-cm
 Since Torque required is 4.41 Kg-cm Motor required should be of Approx. 30 rpm.
 
 
-##BATTERY SIZING
+## BATTERY SIZING
 
 
 We know that P=2xpixNxT/60
