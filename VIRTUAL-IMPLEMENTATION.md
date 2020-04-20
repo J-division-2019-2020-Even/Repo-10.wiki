@@ -75,4 +75,4 @@ P=2x3.142x30x4/60
 
 P=12.5
 
-Since Power is  12.5 the battery required will be of Approx. 12 V.
+Since Power is  12.5 the battery required will be of Approximately 12.
