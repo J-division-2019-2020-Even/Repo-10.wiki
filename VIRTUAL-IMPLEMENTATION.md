@@ -19,7 +19,8 @@
 # Flow Chart of Entire System:
  ![exp_flow](https://user-images.githubusercontent.com/59924751/82556591-ae934a00-9b87-11ea-8cb8-c06cd6e93877.PNG)
 # Circuit Of Entire System:
- ![Stunning Gogo-Curcan (2)](https://user-images.githubusercontent.com/59924751/81068982-dedbb700-8efe-11ea-8add-a733b0c77aba.png)
+  ![circuit](https://user-images.githubusercontent.com/59924751/82559576-84448b00-9b8d-11ea-987a-f703cf603068.PNG)
+
 
 # Bill Of Materials(BOM) of System:
 ![BOM github](https://user-images.githubusercontent.com/59924751/79362685-8602a980-7f64-11ea-8610-7f63443df36c.PNG)
