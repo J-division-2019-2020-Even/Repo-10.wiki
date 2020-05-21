@@ -17,7 +17,7 @@
 # 3D Model of System:
  ![assembly 2](https://user-images.githubusercontent.com/59924751/79363624-c1ea3e80-7f65-11ea-88c9-8b309d260b63.PNG)
 # Flow Chart of Entire System:
-![IMG-20200415-WA0024](https://user-images.githubusercontent.com/59924751/79365416-3faf4980-7f68-11ea-946a-d78650fdf5a6.jpg)
+ 
 # Circuit Of Entire System:
  ![Stunning Gogo-Curcan (2)](https://user-images.githubusercontent.com/59924751/81068982-dedbb700-8efe-11ea-8add-a733b0c77aba.png)
 
