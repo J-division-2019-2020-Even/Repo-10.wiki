@@ -10,7 +10,8 @@
 ![Design 3](https://user-images.githubusercontent.com/59924751/73609567-ef754c00-45f4-11ea-8e22-a6a6af5a47f7.jpeg)
 
 ## Concept 4:
-![Design 4](https://user-images.githubusercontent.com/59924751/73609746-c786e800-45f6-11ea-9782-40647937e873.jpeg)
+![final selected design exploration](https://user-images.githubusercontent.com/59968463/82636916-53ae3100-9c21-11ea-9532-d02c9d5c2a71.jpg)
+
 
 
 ## CONCEPT SELECTION : 
@@ -65,5 +66,4 @@ Concept 4|
 ||Cost|-4|Since extra wooden block is placed and the inner coating of containers is made up steel sheets it is bit costly as compared to the datum
  -------------------------------------------------------------------------------------------------------------------------
 ## Selected Design :
-  ![](![Design 4](https://user-images.githubusercontent.com/59924751/73674516-aeedff00-46d6-11ea-9509-b58d3f34c4dc.jpeg))
-        
+  ![final selected design exploration](https://user-images.githubusercontent.com/59968463/82636916-53ae3100-9c21-11ea-9532-d02c9d5c2a71.jpg)
